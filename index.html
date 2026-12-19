@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Никита Адамка — UI/UX-дизайн и веб-разработка</title>
+  <meta name="description" content="Портфолио Никиты Адамки из Эстонии. Дизайн интерфейсов, адаптивная вёрстка и интерактивная графика.">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="knot.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a class="mark" href="#top" aria-label="Никита Адамка, в начало">НА<span>.</span></a>
+    <nav aria-label="Разделы">
+      <a href="#portfolio">Проекты</a>
+      <a href="#about">Обо мне</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro">
+      <div>
+        <p class="label"><i></i> UI/UX-дизайнер · Эстония</p>
+        <h1>Никита<br>Адамка<span>.</span></h1>
+        <p class="lead">Проектирую интерфейсы и верстаю сайты для телефонов и компьютеров.</p>
+        <a class="button" href="#portfolio">Смотреть проекты <b aria-hidden="true">↓</b></a>
+      </div>
+      <figure id="studio" hidden>
+        <canvas aria-label="Объёмный синий узел из тонких колец"></canvas>
+        <figcaption>
+          <span class="label">01 / Узел</span>
+          <button type="button" aria-label="Повернуть узел">Повернуть ↻</button>
+        </figcaption>
+      </figure>
+    </section>
+    <section id="portfolio">
+      <h2>Проекты</h2>
+      <article>
+        <a class="cover" href="https://github.com/nikityiiika1234/Henry" aria-label="Исходный код Henry на GitHub">
+          <img src="henry.png" alt="">
+          <strong>Henry<br>Sildaru</strong>
+        </a>
+        <div>
+          <p class="label">Лендинг / HTML + CSS</p>
+          <h3>Henry Sildaru</h3>
+          <p>Промостраница фристайлиста Генри Сильдару. На первом экране — фотография спортсмена, ниже — коллекция NFT, публикации в медиа и спонсоры.</p>
+          <a class="link" href="https://github.com/nikityiiika1234/Henry">Код Henry на GitHub ↗</a>
+        </div>
+      </article>
+      <article class="row">
+        <h3>Личное портфолио</h3>
+        <div>
+          <p>Этот сайт я собрал на HTML, CSS и JavaScript. На первом экране можно повернуть узел и увидеть, как из отдельных колец складывается объёмная фигура.</p>
+          <a class="link" href="#top">К началу страницы ↑</a>
+        </div>
+      </article>
+    </section>
+    <section id="about" class="row">
+      <h2>Обо мне</h2>
+      <p class="lead">Я Никита, дизайнер из Эстонии. В работе над сайтом начинаю со структуры страницы, подбираю типографику и цвета, а затем переношу макет в браузер.</p>
+    </section>
+  </main>
+  <footer id="contact">
+    <h2>Контакты</h2>
+    <a class="link" href="https://github.com/nikityiiika1234">GitHub · @nikityiiika1234 ↗</a>
+  </footer>
+</body>
+</html>
