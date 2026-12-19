@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f1fa">
+  <title>Henry Sildaru — Freeskiing / Estonia</title>
+  <meta name="description" content="A photographic profile of Estonian freeskier Henry Sildaru, from the terrain park to the trees.">
+  <link rel="stylesheet" href="src/athlete.css">
+  <script defer src="src/gallery.js"></script>
+</head>
+<body id="top">
+<header>
+  <a class="brand" href="#top" aria-label="Henry Sildaru home">
+    <svg viewBox="0 0 62 36" width="54" aria-hidden="true"><path fill="currentColor" d="M0 34 19 2h10L10 34zm16 0L35 2h10L26 34zm16 0 14-24 15 24H50l-4-7-4 7z"/></svg>
+    <span>Henry Sildaru</span>
+  </a>
+  <nav><a href="#profile">Profile</a><a href="#photos">Photography</a></nav>
+  <small><i></i> EST</small>
+</header>
+<main>
+  <section class="hero" aria-label="Featured photographs">
+    <img id="scene" src="assets/rail-sunset.png" alt="Henry balancing on a curved rail in golden light" fetchpriority="high">
+    <div class="title">
+      <small>Estonia &nbsp; / &nbsp; Freeskiing</small>
+      <h1>Henry<br>Sildaru</h1>
+      <a class="pill" href="#photos">Explore the gallery <span>↘</span></a>
+    </div>
+    <div class="rail">
+      <small id="caption" aria-live="polite">01 / 03 &nbsp; Golden hour</small>
+      <div class="controls">
+        <button aria-label="Previous photograph" data-step="-1">←</button>
+        <button aria-label="Next photograph" data-step="1">→</button>
+      </div>
+    </div>
+  </section>
+  <section id="profile">
+    <div><small>01 &nbsp; / &nbsp; Profile</small><h2>Henry Sildaru</h2></div>
+    <div>
+      <p>Henry is a freeskier from Estonia. In March 2021, at just 14, he competed at the Junior World Championships in Krasnoyarsk.</p>
+      <details>
+        <summary>What is slopestyle?</summary>
+        Skiers choose a line through a series of rails and jumps. Judges look at the difficulty and variety of tricks, the height of each jump and the control of the landing.
+      </details>
+      <details>
+        <summary>What is big air?</summary>
+        One jump puts a single trick in focus. Watch how the skier sets up the rotation at takeoff, grabs a ski in the air and spots the landing.
+      </details>
+    </div>
+  </section>
+  <section id="photos">
+    <small>02 &nbsp; / &nbsp; Photo archive</small>
+    <div class="bar">
+      <h2>In motion</h2>
+      <div class="filters" role="group" aria-label="Filter photographs">
+        <button aria-pressed="true">All</button><button aria-pressed="false">Park</button><button aria-pressed="false">Forest</button>
+      </div>
+    </div>
+    <div class="grid"></div>
+  </section>
+</main>
+<footer>Henry Sildaru &nbsp; / &nbsp; Portfolio concept <a href="#top">Back to top ↑</a></footer>
+<dialog aria-label="Photo viewer">
+  <form method="dialog"><button aria-label="Close viewer">×</button></form>
+  <img alt="">
+  <div class="rail">
+    <small aria-live="polite"></small>
+    <div class="controls">
+      <button aria-label="Previous photo" data-step="-1">←</button>
+      <button aria-label="Next photo" data-step="1">→</button>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>

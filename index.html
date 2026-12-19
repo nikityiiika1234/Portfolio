@@ -3,66 +3,76 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Никита Адамка — UI/UX-дизайн и веб-разработка</title>
-  <meta name="description" content="Портфолио Никиты Адамки из Эстонии. Дизайн интерфейсов, адаптивная вёрстка и интерактивная графика.">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="knot.js"></script>
+  <title>Никита Адамка — интерфейсы и веб-разработка</title>
+  <meta name="description" content="Портфолио Никиты Адамки. Адаптивные сайты и интерактивная графика на JavaScript.">
+  <link rel="stylesheet" href="src/portfolio.css">
+  <script defer src="src/sculpture.js"></script>
+  <script defer src="src/interface.js"></script>
 </head>
 <body id="top">
-  <header>
-    <a class="mark" href="#top" aria-label="Никита Адамка, в начало">НА<span>.</span></a>
-    <nav aria-label="Разделы">
-      <a href="#portfolio">Проекты</a>
-      <a href="#about">Обо мне</a>
-      <a href="#contact">Контакты</a>
-    </nav>
-  </header>
-  <main>
-    <section class="intro">
+<header>
+  <a class="brand" href="#top" aria-label="Никита Адамка, в начало"><span>✦</span> Никита Адамка</a>
+  <nav><a href="#projects">Работы</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a></nav>
+  <button id="theme" aria-label="Тёмная тема" aria-pressed="false" title="Сменить тему">
+    <svg viewBox="0 0 24 24" width="21" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/>
+    </svg>
+  </button>
+</header>
+<main>
+  <section class="intro">
+    <div>
+      <small><i></i> UI/UX-дизайн &nbsp; / &nbsp; Эстония</small>
+      <h1>Никита<br><em>Адамка</em></h1>
+      <p>Проектирую интерфейсы и пишу код. Люблю чистую типографику, мягкий свет и графику, с которой можно играть.</p>
+      <a class="primary" href="#projects">Смотреть работы <span>↓</span></a>
+    </div>
+    <figure>
+      <canvas aria-label="Интерактивная фиолетовая скульптура. Проведи по ней, чтобы повернуть."></canvas>
+      <figcaption>
+        <button id="prev" aria-label="Предыдущая фигура">←</button>
+        <output>01 / Сфера</output>
+        <button id="next" aria-label="Следующая фигура">→</button>
+        <button id="motion" aria-label="Включить вращение" title="Вращение">▷</button>
+      </figcaption>
+    </figure>
+  </section>
+  <section id="projects">
+    <h2>Работы<sup>02</sup></h2>
+    <article>
+      <a class="cover" href="projects/henry/index.html" aria-label="Открыть демоверсию Henry Sildaru">
+        <img src="projects/henry/assets/rail-sunset.png" alt="">
+        <strong>Henry<br>Sildaru</strong><span>↗</span>
+      </a>
       <div>
-        <p class="label"><i></i> UI/UX-дизайнер · Эстония</p>
-        <h1>Никита<br>Адамка<span>.</span></h1>
-        <p class="lead">Проектирую интерфейсы и верстаю сайты для телефонов и компьютеров.</p>
-        <a class="button" href="#portfolio">Смотреть проекты <b aria-hidden="true">↓</b></a>
+        <small>01 &nbsp; / &nbsp; Спортивный сайт</small>
+        <h3>Henry Sildaru</h3>
+        <p>Фотосайт эстонского фристайлиста. Снимки можно отбирать по месту съёмки и листать свайпом или стрелками.</p>
+        <div class="links"><a class="primary" href="projects/henry/index.html">Открыть сайт ↗</a>
+          <a href="https://github.com/nikityiiika1234/Henry/tree/codex/henry-studio">Код на GitHub ↗</a></div>
+        <details><summary>Как устроена галерея</summary>Один список фотографий управляет обложкой, сеткой и просмотром крупных кадров. Если выбрать только лесные снимки, стрелки будут листать именно их.</details>
       </div>
-      <figure id="studio" hidden>
-        <canvas aria-label="Объёмный синий узел из тонких колец"></canvas>
-        <figcaption>
-          <span class="label">01 / Узел</span>
-          <button type="button" aria-label="Повернуть узел">Повернуть ↻</button>
-        </figcaption>
-      </figure>
-    </section>
-    <section id="portfolio">
-      <h2>Проекты</h2>
-      <article>
-        <a class="cover" href="https://github.com/nikityiiika1234/Henry" aria-label="Исходный код Henry на GitHub">
-          <img src="henry.png" alt="">
-          <strong>Henry<br>Sildaru</strong>
-        </a>
-        <div>
-          <p class="label">Лендинг / HTML + CSS</p>
-          <h3>Henry Sildaru</h3>
-          <p>Промостраница фристайлиста Генри Сильдару. На первом экране — фотография спортсмена, ниже — коллекция NFT, публикации в медиа и спонсоры.</p>
-          <a class="link" href="https://github.com/nikityiiika1234/Henry">Код Henry на GitHub ↗</a>
-        </div>
-      </article>
-      <article class="row">
-        <h3>Личное портфолио</h3>
-        <div>
-          <p>Этот сайт я собрал на HTML, CSS и JavaScript. На первом экране можно повернуть узел и увидеть, как из отдельных колец складывается объёмная фигура.</p>
-          <a class="link" href="#top">К началу страницы ↑</a>
-        </div>
-      </article>
-    </section>
-    <section id="about" class="row">
-      <h2>Обо мне</h2>
-      <p class="lead">Я Никита, дизайнер из Эстонии. В работе над сайтом начинаю со структуры страницы, подбираю типографику и цвета, а затем переношу макет в браузер.</p>
-    </section>
-  </main>
-  <footer id="contact">
-    <h2>Контакты</h2>
-    <a class="link" href="https://github.com/nikityiiika1234">GitHub · @nikityiiika1234 ↗</a>
-  </footer>
+    </article>
+    <article>
+      <a class="art" href="#top" aria-label="К интерактивной графике"><canvas id="poster" aria-hidden="true"></canvas></a>
+      <div>
+        <small>02 &nbsp; / &nbsp; Canvas · JavaScript</small>
+        <h3>Формы света</h3>
+        <p>Три объёмные фигуры из тонких линий. На первом экране выбери форму, потяни её в сторону или включи вращение.</p>
+        <a class="primary" href="#top">Попробовать ↑</a>
+        <details><summary>Как я рисую объём</summary>JavaScript рассчитывает точки на поверхности фигуры и поворачивает их в пространстве. Линии на переднем плане плотнее и ярче дальних. Так плоский рисунок получает глубину.</details>
+      </div>
+    </article>
+  </section>
+  <section id="about">
+    <h2>Обо мне</h2>
+    <div>
+      <p>Я Никита, дизайнер из Эстонии. Мне интересно, как меняется впечатление от сайта, когда двигаешь один элемент, выбираешь другой шрифт или убираешь лишнюю анимацию.</p>
+      <details><summary>Дизайн интерфейсов</summary>Разбираю путь посетителя, выстраиваю иерархию текста и подбираю визуальный ритм страницы.</details>
+      <details><summary>Веб-разработка</summary>Верстаю на HTML и CSS, пишу интерактивные компоненты на JavaScript. Для рисования в браузере использую Canvas.</details>
+    </div>
+  </section>
+</main>
+<footer id="contact"><h2>Контакты</h2><a href="https://github.com/nikityiiika1234">@nikityiiika1234 ↗</a><button id="copy">Скопировать GitHub</button></footer>
 </body>
 </html>

@@ -1,0 +1,64 @@
+* { box-sizing:border-box }
+:root { --ink:#211d32; --violet:#6647aa; --mist:#f3f1fa; --rule:1px solid #d5d0e1 }
+body { margin:auto; width:min(94%,1500px); font:16px/1.55 "Segoe UI",sans-serif; background:var(--mist); color:var(--ink) }
+a { color:inherit; text-decoration:none }
+a:hover, summary:hover { color:var(--violet) }
+button, summary { cursor:pointer }
+button { font:inherit; color:inherit; background:none; border:none; padding:0 }
+:focus-visible { outline:3px solid #aa86fa; outline-offset:3px }
+header,nav,.brand,.bar,.rail,footer,.controls,.filters,small,.pill { display:flex; align-items:center; gap:12px }
+header,.bar,.rail,footer { justify-content:space-between }
+header { padding:20px 2% }
+nav { gap:clamp(16px,4vw,60px); font-weight:600 }
+.brand { font: bold 22px Arial; letter-spacing:-1px }
+svg, small { color:var(--violet) }
+small { font:700 13px/1.5 Consolas,monospace; text-transform:uppercase; letter-spacing:.1em }
+i { width:24px; height:15px; background:linear-gradient(#438bda 33%,#222 33% 66%,white 66%) }
+.hero { position:relative; isolation:isolate; overflow:hidden; background:#332953; height:clamp(540px,73svh,860px); border-radius:28px; color:white; display:flex; flex-direction:column; padding:3% 5%; touch-action:pan-y }
+#scene,.hero::after { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:70% 50%; z-index:-2 }
+.hero::after { content:""; background:linear-gradient(90deg,#1d123bbd,transparent 76%),linear-gradient(0deg,#241544ba,transparent 40%),#6a50a61a; z-index:-1 }
+.title { margin:auto 0 }
+.hero small, dialog small { color:#f3edff }
+h1,h2 { margin:0; font-family:Arial,sans-serif; letter-spacing:-.075em }
+h1 { margin:22px 0 34px -.04em; font-size:min(11.6vw,18svh,180px); line-height:.82; text-transform:uppercase; font-style:italic; font-weight:1000 }
+.pill { width:fit-content; color:var(--ink); background:#e9ddff; padding:12px 22px; border-radius:32px; font-weight:600; gap:24px }
+.pill span { font-size:20px }
+.controls button, form button { border-radius:50%; border:1px solid #ffffff99; width:48px; height:48px; font:24px Arial }
+.controls button:hover,form button:hover,.pill:hover { background:white; color:var(--ink) }
+#profile,#photos { padding:clamp(52px,7vw,112px) 3%; border-bottom:var(--rule) }
+#profile { display:grid; grid-template-columns:1fr 1fr; gap:6vw }
+h2 { font-size:clamp(46px,6vw,94px); line-height:1; margin-top:16px }
+p { font-size:clamp(21px,2vw,32px); line-height:1.32; letter-spacing:-.03em; margin:0 0 28px }
+details { border-top:var(--rule); padding:16px 0; max-width:65ch }
+summary { font-weight:600 }
+details[open] summary { margin-bottom:12px }
+.bar { flex-wrap:wrap; margin-bottom:30px }
+.filters { gap:4px; background:#e5e0f0; border-radius:32px; padding:4px }
+.filters button { padding:8px 20px; border-radius:28px }
+[aria-pressed=true] { background:var(--violet); color:white }
+.grid { display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(12px,2vw,32px) }
+.grid button { text-align:left; font-weight:600 }
+.grid img { display:block; width:100%; aspect-ratio:1.28; object-fit:cover; border-radius:16px; margin-bottom:10px }
+.grid button:hover img { filter:brightness(1.13) }
+dialog { background:#221d32; color:white; border:0; border-radius:22px; width:min(94vw,1050px); padding:16px }
+dialog::backdrop { background:#151120dd }
+dialog img { display:block; width:100%; height:60svh; object-fit:contain; margin:10px auto 16px; touch-action:pan-y }
+form { text-align:right }
+body:has(dialog[open]) { overflow:hidden }
+footer { padding:32px 3%; font-size:14px }
+@media(max-width:760px) {
+  header { font-size:14px }
+  header small,.brand span { display:none }
+  .hero { height:70svh; min-height:460px; padding:24px 6%; border-radius:20px }
+  #scene { object-position:79% center }
+  .hero::after { background:linear-gradient(0deg,#1e123cee,transparent 95%) }
+  .title { margin:auto 0 36px }
+  h1 { font-size:min(17vw,100px); margin-block:14px 26px }
+  small { font-size:11px }
+  .controls { gap:6px }
+  .controls button { width:42px; height:42px }
+  #profile { grid-template-columns:1fr }
+  .grid { grid-template-columns:repeat(2,1fr); font-size:14px }
+  .bar { gap:22px }
+  footer { font-size:12px }
+}
